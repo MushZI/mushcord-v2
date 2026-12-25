@@ -6,7 +6,7 @@
 
 **Mod client natif haute performance pour Discord Phoenix.**
 
-[![Release](https://img.shields.io/github/v/release/MushZI/mushcord-v2?style=for-the-badge&color=5865F2&label=Download)](https://github.com/MushZI/mushcord-v2/releases)
+[![Release](https://img.shields.io/github/v/release/MushZI/mushcord-v2?style=for-the-badge&color=5865F2&label=Download%20Launcher)](https://github.com/MushZI/mushcord-v2/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20(Phoenix)-8B5CF6?style=for-the-badge&logo=windows&logoColor=white)](#installation)
 [![Audio](https://img.shields.io/badge/Audio-510%20kbps%20Stereo%20Filterless-22C55E?style=for-the-badge)](#fonctionnalités-principales)
 
@@ -43,9 +43,9 @@ Mushcord v2 embarque également **plein d'autres plugins exclusifs et utilitaire
 
 ## Installation
 
-1. Télécharge la dernière version depuis la page [**Releases**](https://github.com/MushZI/mushcord-v2/releases).
-2. Ferme Discord Phoenix.
-3. Lance l'installateur (ou place `version.dll` dans le dossier Discord Phoenix) puis relance Discord.
+1. Télécharge le **Mushcord v2 Launcher** depuis la page [**Releases**](https://github.com/MushZI/mushcord-v2/releases).
+2. Lance le launcher et clique sur **Install** — tout se fait automatiquement (détection de Discord Phoenix, installation et mises à jour).
+3. Relance Discord et profite de **Mushcord v2**.
 
 ---
 
